@@ -1,2 +1,7 @@
-# demo-odontologia-amalia-caldentey
-Demo web para Odontología Amalia Caldentey — diseñada por eterlab.
+# Odontología Amalia Caldentey
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
